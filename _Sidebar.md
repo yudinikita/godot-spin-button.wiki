@@ -1,0 +1,2 @@
+- [Addon on Asset Library](https://godotengine.org/asset-library/asset/2454)
+- [Repository](https://github.com/nblackninja/godot-spin-button/)
