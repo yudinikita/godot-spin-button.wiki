@@ -18,5 +18,5 @@
   * [Keyboard Control](https://github.com/nblackninja/godot-spin-button/wiki/Keyboard-Control)
   * [Mousewheel Control](https://github.com/nblackninja/godot-spin-button/wiki/Mousewheel-Control)
 * [Theme](https://github.com/nblackninja/godot-spin-button/wiki/Theme)
-  * [How create a theme](https://github.com/nblackninja/godot-spin-button/wiki/How-create-a-theme)
+  * [How to create a theme](https://github.com/nblackninja/godot-spin-button/wiki/How-to-create-a-theme)
   * [Theme Module](https://github.com/nblackninja/godot-spin-button/wiki/Theme-module)
