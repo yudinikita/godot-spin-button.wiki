@@ -20,3 +20,4 @@
 * [Theme](https://github.com/nblackninja/godot-spin-button/wiki/Theme)
   * [How to create a theme](https://github.com/nblackninja/godot-spin-button/wiki/How-to-create-a-theme)
   * [Theme Module](https://github.com/nblackninja/godot-spin-button/wiki/Theme-module)
+* [FAQ](https://github.com/nblackninja/godot-spin-button/wiki/FAQ)
