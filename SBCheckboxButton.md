@@ -1,6 +1,6 @@
-## ![SBCheckboxButton icon](https://github.com/nblackninja/godot-spin-button/assets/36636599/f0771ddf-6c46-44fd-b0f9-650a19951a31) SBCheckboxButton
+## ![SBCheckboxButton icon](https://github.com/yudinikita/godot-spin-button/assets/36636599/f0771ddf-6c46-44fd-b0f9-650a19951a31) SBCheckboxButton
 
-**Inherits:** [SBButton](https://github.com/nblackninja/godot-spin-button/wiki/SBButton)
+**Inherits:** [SBButton](https://github.com/yudinikita/godot-spin-button/wiki/SBButton)
 
 A button that represents a binary choice.
 
@@ -33,7 +33,7 @@ After we initialize we have its initialized instance in variable with helpful me
 
 SpinButton comes with some theme properties that you apply for styling.
 
-> See [Theme Module](https://github.com/nblackninja/godot-spin-button/wiki/Theme-module)
+> See [Theme Module](https://github.com/yudinikita/godot-spin-button/wiki/Theme-module)
 
 ***
 
