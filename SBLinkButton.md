@@ -1,6 +1,6 @@
-## ![SBLinkButton icon](https://github.com/nblackninja/godot-spin-button/assets/36636599/5a646eec-9ba5-400b-b4f1-2ad03b8c1624) SBLinkButton
+## ![SBLinkButton icon](https://github.com/yudinikita/godot-spin-button/assets/36636599/5a646eec-9ba5-400b-b4f1-2ad03b8c1624) SBLinkButton
 
-**Inherits:** [SBButton](https://github.com/nblackninja/godot-spin-button/wiki/SBButton)
+**Inherits:** [SBButton](https://github.com/yudinikita/godot-spin-button/wiki/SBButton)
 
 A button that represents a link.
 
@@ -34,4 +34,4 @@ After we initialize we have its initialized instance in variable with helpful me
 
 SpinButton comes with some theme properties that you apply for styling.
 
-> See [Theme Module](https://github.com/nblackninja/godot-spin-button/wiki/Theme-module)
+> See [Theme Module](https://github.com/yudinikita/godot-spin-button/wiki/Theme-module)
