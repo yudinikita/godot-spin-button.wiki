@@ -1,6 +1,6 @@
-## ![SBSpinButton icon](https://github.com/nblackninja/godot-spin-button/assets/36636599/c87b181c-f251-4b28-81de-faf7aef5b608) SBSpinButton
+## ![SBSpinButton icon](https://github.com/yudinikita/godot-spin-button/assets/36636599/c87b181c-f251-4b28-81de-faf7aef5b608) SBSpinButton
 
-**Inherits:** [SBButton](https://github.com/nblackninja/godot-spin-button/wiki/SBButton)
+**Inherits:** [SBButton](https://github.com/yudinikita/godot-spin-button/wiki/SBButton)
 
 A spin button that represents a selectable items with prev and next buttons.
 
@@ -80,7 +80,7 @@ After we initialize we have its initialized instance in variable with helpful me
 
 SpinButton comes with some theme properties that you apply for styling.
 
-> See [Theme Module](https://github.com/nblackninja/godot-spin-button/wiki/Theme-module)
+> See [Theme Module](https://github.com/yudinikita/godot-spin-button/wiki/Theme-module)
 
 ***
 
