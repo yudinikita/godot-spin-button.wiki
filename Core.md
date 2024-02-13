@@ -4,5 +4,5 @@
 - **SBButton**: Button with basic functionality and exportable properties.
 
 ## Links
-* [SBBaseButton](https://github.com/nblackninja/godot-spin-button/wiki/SBBaseButton)
-* [SBButton](https://github.com/nblackninja/godot-spin-button/wiki/SBButton)
+* [SBBaseButton](https://github.com/yudinikita/godot-spin-button/wiki/SBBaseButton)
+* [SBButton](https://github.com/yudinikita/godot-spin-button/wiki/SBButton)
