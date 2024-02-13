@@ -10,7 +10,7 @@ The addon adds a new "SpinButton" element that think of this thing as a dropdown
 
 ## Getting Started
 
-First, make sure you've followed the [Installation](https://github.com/nblackninja/godot-spin-button?tab=readme-ov-file#-getting-started) instructions from the README file. Ensure that the addon is activated in your Godot project.
+First, make sure you've followed the [Installation](https://github.com/yudinikita/godot-spin-button?tab=readme-ov-file#-getting-started) instructions from the README file. Ensure that the addon is activated in your Godot project.
 
 ## Initialize SpinButton
 
