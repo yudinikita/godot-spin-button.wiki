@@ -1,8 +1,8 @@
-## ![SBBaseButton icon](https://github.com/nblackninja/godot-spin-button/assets/36636599/f309b457-423e-4ac1-83ff-2e795163857a) SBBaseButton
+## ![SBBaseButton icon](https://github.com/yudinikita/godot-spin-button/assets/36636599/f309b457-423e-4ac1-83ff-2e795163857a) SBBaseButton
 
 **Inherits:** [BaseButton](https://docs.godotengine.org/en/stable/classes/class_button.html#button)
 
-**Inherited By:** [SBButton](https://github.com/nblackninja/godot-spin-button/wiki/SBButton)
+**Inherited By:** [SBButton](https://github.com/yudinikita/godot-spin-button/wiki/SBButton)
 
 Abstract base class for GUI SBButtons.
 
@@ -35,7 +35,7 @@ After we initialize we have its initialized instance in variable with helpful me
 
 SpinButton comes with some theme properties that you apply for styling.
 
-> See [Theme Module](https://github.com/nblackninja/godot-spin-button/wiki/Theme-module)
+> See [Theme Module](https://github.com/yudinikita/godot-spin-button/wiki/Theme-module)
 
 ***
 
