@@ -1,8 +1,8 @@
-## ![SBButton icon](https://github.com/nblackninja/godot-spin-button/assets/36636599/25edeb68-9784-4045-a941-e1df6ba09b0b) SBButton
+## ![SBButton icon](https://github.com/yudinikita/godot-spin-button/assets/36636599/25edeb68-9784-4045-a941-e1df6ba09b0b) SBButton
 
-**Inherits:** [SBBaseButton](https://github.com/nblackninja/godot-spin-button/wiki/SBBaseButton)
+**Inherits:** [SBBaseButton](https://github.com/yudinikita/godot-spin-button/wiki/SBBaseButton)
 
-**Inherited By:** [SBSpinButton](https://github.com/nblackninja/godot-spin-button/wiki/SBSpinButton), [SBSliderButton](https://github.com/nblackninja/godot-spin-button/wiki/SBSliderButton), [SBLinkButton](https://github.com/nblackninja/godot-spin-button/wiki/SBLinkButton), [SBCheckboxButton](https://github.com/nblackninja/godot-spin-button/wiki/SBCheckboxButton), [SBCheckButton](https://github.com/nblackninja/godot-spin-button/wiki/SBCheckButton), [SBCustomButton](https://github.com/nblackninja/godot-spin-button/wiki/SBCustomButton)
+**Inherited By:** [SBSpinButton](https://github.com/yudinikita/godot-spin-button/wiki/SBSpinButton), [SBSliderButton](https://github.com/yudinikita/godot-spin-button/wiki/SBSliderButton), [SBLinkButton](https://github.com/yudinikita/godot-spin-button/wiki/SBLinkButton), [SBCheckboxButton](https://github.com/yudinikita/godot-spin-button/wiki/SBCheckboxButton), [SBCheckButton](https://github.com/yudinikita/godot-spin-button/wiki/SBCheckButton), [SBCustomButton](https://github.com/yudinikita/godot-spin-button/wiki/SBCustomButton)
 
 Base class for spin buttons.
 
@@ -60,7 +60,7 @@ After we initialize we have its initialized instance in variable with helpful me
 
 SpinButton comes with some theme properties that you apply for styling.
 
-> See [Theme Module](https://github.com/nblackninja/godot-spin-button/wiki/Theme-module)
+> See [Theme Module](https://github.com/yudinikita/godot-spin-button/wiki/Theme-module)
 
 ***
 
