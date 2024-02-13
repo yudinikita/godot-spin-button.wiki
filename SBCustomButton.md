@@ -1,6 +1,6 @@
-## ![SBCustomButton icon](https://github.com/nblackninja/godot-spin-button/assets/36636599/dacb67be-b67a-4b8c-a666-2f535e5c3aaa) SBCustomButton
+## ![SBCustomButton icon](https://github.com/yudinikita/godot-spin-button/assets/36636599/dacb67be-b67a-4b8c-a666-2f535e5c3aaa) SBCustomButton
 
-**Inherits:** [SBButton](https://github.com/nblackninja/godot-spin-button/wiki/SBButton)
+**Inherits:** [SBButton](https://github.com/yudinikita/godot-spin-button/wiki/SBButton)
 
 A themed spin button that contain button.
 
@@ -29,4 +29,4 @@ After we initialize we have its initialized instance in variable with helpful me
 
 SpinButton comes with some theme properties that you apply for styling.
 
-> See [Theme Module](https://github.com/nblackninja/godot-spin-button/wiki/Theme-module)
+> See [Theme Module](https://github.com/yudinikita/godot-spin-button/wiki/Theme-module)
