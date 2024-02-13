@@ -1,6 +1,6 @@
-## ![SBSliderButton icon](https://github.com/nblackninja/godot-spin-button/assets/36636599/987ce199-02fd-4b87-b99e-4c149ed7d25e) SBSliderButton
+## ![SBSliderButton icon](https://github.com/yudinikita/godot-spin-button/assets/36636599/987ce199-02fd-4b87-b99e-4c149ed7d25e) SBSliderButton
 
-**Inherits:** [SBButton](https://github.com/nblackninja/godot-spin-button/wiki/SBButton)
+**Inherits:** [SBButton](https://github.com/yudinikita/godot-spin-button/wiki/SBButton)
 
 A button with a horizontal slider.
 
@@ -71,7 +71,7 @@ After we initialize we have its initialized instance in variable with helpful me
 
 SpinButton comes with some theme properties that you apply for styling.
 
-> See [Theme Module](https://github.com/nblackninja/godot-spin-button/wiki/Theme-module)
+> See [Theme Module](https://github.com/yudinikita/godot-spin-button/wiki/Theme-module)
 
 ***
 
