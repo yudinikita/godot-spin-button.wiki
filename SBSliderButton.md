@@ -48,6 +48,7 @@ Includes all Slider properties, see [Slider](https://docs.godotengine.org/en/sta
 | keyboard_page_up_down | bool | `true` | When enabled it will enable keyboard navigation by **Page Up** and **Page Down** keys. |
 | keyboard_input_handled | bool | `true` | Stops the input from propagating further down the `SceneTree`. If `true` then does not allow scrolling in ScrollContainer. |
 | keyboard_release_on_edges | bool | `false` | Set to `true` and will release input event and allow page left/right when on edge positions (in the beginning or in the end). |
+| keyboard_allow_echo | bool | `false` | Set to `true` to allow echo event. |
 | keyboard_threshold_strength | float | `0.5` | Minimum input strength to trigger item change. See more: method Input.get_action_strength. |
 | keyboard_next_action_name | String | `ui_right` | Action name for next item. |
 | keyboard_prev_action_name | String | `ui_left` | Action name for previous item. |
