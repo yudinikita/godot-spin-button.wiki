@@ -16,6 +16,7 @@ Let's look on list of all available properties:
 | prev_action_name | String | `ui_left` | Action name for previous item. |
 | input_handled | bool | `true` | Stops the input from propagating further down the `SceneTree`. If `true` then does not allow scrolling in ScrollContainer. |
 | release_on_edges | int | `4` | Set to `true` and will release input event and allow page left/right when on edge positions (in the beginning or in the end). |
+| keyboard_allow_echo | bool | `false` | Set to `true` to allow echo event. |
 
 ## Methods
 
